@@ -1,0 +1,22 @@
+  
+body
+{
+    background-color: cornflowerblue;
+}
+h2{
+    color: crimson;
+    font-size: 40px;
+    background-color: darkblue;
+    text-align: center;
+}
+marquee{
+    background-color: aqua;
+    font-size: 30px;
+}
+mark{
+    background-color:orange;
+}
+p
+{
+  font-size: 25px;
+}
